@@ -5,8 +5,8 @@
 class _declspec(dllexport) CMD5 : public CHashBase
 {
 public:
-	CMD5(VOID);
-	~CMD5(VOID);
+	CMD5(void);
+	~CMD5(void);
 
 public:
 	inline unsigned int HashDigestSize(void)
@@ -19,7 +19,7 @@ private:
 	unsigned int CalcData[16];
 
 public:
-	bool InitHash(unsigned char* pBaseData = NULL);
+	bool InitHash(unsigned char* pBaseData = 0);
 	bool CalcHash(unsigned char* pBufferIn, int BufferInSize, unsigned char* pDigestOut);
 
 public:

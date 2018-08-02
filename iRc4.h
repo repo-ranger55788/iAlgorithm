@@ -1,12 +1,10 @@
 #pragma once
 
-#include <windows.h>
-
 class _declspec(dllexport) CRC4
 {
 public:
-	CRC4(VOID);
-	~CRC4(VOID);
+	CRC4(void);
+	~CRC4(void);
 
 private:
 	unsigned char* pRC4Key;
@@ -38,7 +36,7 @@ private:
 	bool SetKey(unsigned char* pKey, int KeySize);
 
 private:
-	VOID InitStateAndTemp();
-	VOID RangeState();
-	VOID KeyStream(int BufferLength);
+	void InitStateAndTemp();
+	void RangeState();
+	void KeyStream(int BufferLength);
 };
